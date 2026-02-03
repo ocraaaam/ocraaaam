@@ -1,28 +1,31 @@
 # 💫 About Me:
-🎓 About Me<br><br>
-🎓 Computer Science student with a strong interest in low-level programming and system-level concepts.<br><br>
+# 🎓 About Me<br><br>
 
-💻 I have mastered C and C++ through projects and exercises, with a focus on memory management, performance, and clean code design.<br><br>
+🎓 Computer Science student with a strong interest in low-level programming, system-level concepts, and Artificial Intelligence.<br><br>
 
-📘 Currently studying algorithms, data structures, databases, and computer networks to strengthen my core Computer Science foundations.<br><br>
+💻 I have mastered **C and C++** through projects and exercises, focusing on memory management, performance, and clean code design.<br><br>
 
-🎮 Passionate about videogames, both as entertainment and as a technical field, with curiosity about performance, real-time systems, and game logic.<br><br>
+📘 Currently studying **algorithms, data structures, databases, computer networks**, and exploring AI fundamentals to strengthen my CS foundations and connect them with real-world applications.<br><br>
 
-💾 Technical Interests<br><br>
+🎮 Passionate about videogames, both as entertainment and from a technical perspective, curious about performance, real-time systems, and game logic.<br><br>
 
-⚙️ C / C++ development, memory management, and performance-oriented code.<br><br>
+---<br><br>
 
-🧱 Systems programming, operating systems, and compilation models.<br><br>
+## 💾 Technical Interests<br><br>
 
-🤖 Exploring Artificial Intelligence fundamentals and how they connect with software engineering and real-world systems.<br><br>
+⚙️ **C / C++ development**, memory management, and performance-oriented code<br><br>
+🧱 **Systems programming**, operating systems, and compilation models<br><br>
+🤖 **Artificial Intelligence**, connecting AI concepts with software engineering and low-level systems<br><br>
+🖥️ **Processing, Assembly, and Logisim** for hands-on experimentation and learning<br><br>
 
-🚀 Goals<br><br>
+---<br><br>
 
-🚀 Improve my understanding of core CS topics and write robust, efficient, and well-structured code.<br><br>
+## 🚀 Goals<br><br>
 
-📚 Work on projects that deepen my skills while remaining clean, maintainable, and well-organized.<br><br>
+🚀 Improve my understanding of **core CS topics** and write robust, efficient, and maintainable code<br><br>
+📚 Work on projects that deepen my skills while remaining well-structured and clear<br><br>
+🌱 Continuously learn, experiment, and push my limits in programming and AI<br><br>
 
-🌱 Continuously learning, experimenting, and improving.
 
 
 
