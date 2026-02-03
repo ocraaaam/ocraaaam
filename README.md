@@ -1,5 +1,29 @@
 # 💫 About Me:
-🎓 About Me<br><br>🎓 Computer Science student with a strong interest in low-level programming.<br><br>💻 Focused on mastering C and C++ through projects, exercises and system-level concepts.<br><br>📘 Curious about algorithms, data structures and software design.<br><br>💾 Technical Interests<br><br>⚙️ C / C++ development, memory management and performance-oriented code.<br><br>🧱 Systems programming, operating systems and compilation models.<br><br>🤖 Exploring Artificial Intelligence fundamentals and how they connect with software engineering.<br><br>🚀 Goals<br><br>🚀 Improve my understanding of core CS topics and write more robust, efficient code.<br><br>📚 Work on projects that deepen my skills while remaining clean, maintainable and well-structured.<br><br>🌱 Continuously learning and experimenting.
+🎓 About Me<br><br>
+🎓 Computer Science student with a strong interest in low-level programming and system-level concepts.<br><br>
+
+💻 I have mastered C and C++ through projects and exercises, with a focus on memory management, performance, and clean code design.<br><br>
+
+📘 Currently studying algorithms, data structures, databases, and computer networks to strengthen my core Computer Science foundations.<br><br>
+
+🎮 Passionate about videogames, both as entertainment and as a technical field, with curiosity about performance, real-time systems, and game logic.<br><br>
+
+💾 Technical Interests<br><br>
+
+⚙️ C / C++ development, memory management, and performance-oriented code.<br><br>
+
+🧱 Systems programming, operating systems, and compilation models.<br><br>
+
+🤖 Exploring Artificial Intelligence fundamentals and how they connect with software engineering and real-world systems.<br><br>
+
+🚀 Goals<br><br>
+
+🚀 Improve my understanding of core CS topics and write robust, efficient, and well-structured code.<br><br>
+
+📚 Work on projects that deepen my skills while remaining clean, maintainable, and well-organized.<br><br>
+
+🌱 Continuously learning, experimenting, and improving.
+
 
 
 ## 🌐 Socials:
