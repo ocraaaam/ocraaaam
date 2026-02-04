@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 🎓 About Me<br><br>
+
 
 🎓 Computer Science student with a strong interest in low-level programming, system-level concepts, and Artificial Intelligence.<br><br>
 
