@@ -1,7 +1,7 @@
 # 💫 About Me:
 
 
-🎓 Computer Science student with a strong interest in low-level programming, system-level concepts, and Artificial Intelligence.<br><br>
+🎓 Computer Science student with a strong interest in high-level programming, system-level concepts, and Artificial Intelligence.<br><br>
 
 💻 I have mastered **C and C++** through projects and exercises, focusing on memory management, performance, and clean code design.<br><br>
 
